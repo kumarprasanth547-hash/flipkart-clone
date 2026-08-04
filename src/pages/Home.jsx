@@ -69,8 +69,6 @@ function Home() {
     } else {
       matchesCategory = prodCat.includes(selCat);
     }
-
-
     if (!matchesCategory) return false;
     if (!searchQuery || !searchQuery.trim()) return true;
 

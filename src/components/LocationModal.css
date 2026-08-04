@@ -1,0 +1,266 @@
+.location-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+  padding: 16px;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.location-modal-card {
+  background: #ffffff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.location-modal-header {
+  background: #2874f0;
+  color: #ffffff;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.location-modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.close-modal-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.current-location-banner {
+  background: #e8f5e9;
+  border-bottom: 1px solid #c8e6c9;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.loc-icon {
+  font-size: 24px;
+}
+
+.loc-label {
+  font-size: 11px;
+  color: #2e7d32;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.loc-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1b5e20;
+  margin: 0;
+}
+
+/* TABS */
+.location-tabs {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+  background: #f8f9fa;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  color: #2874f0;
+  border-bottom-color: #2874f0;
+  background: #ffffff;
+}
+
+.location-modal-body {
+  padding: 20px;
+}
+
+.tab-desc {
+  font-size: 13px;
+  color: #666666;
+  margin: 0 0 16px 0;
+}
+
+/* PINCODE FORM */
+.pincode-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.pincode-field {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.apply-pincode-btn {
+  background: #2874f0;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.detected-city-badge {
+  background: #f0f5ff;
+  color: #2874f0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.quick-pincodes {
+  margin-bottom: 20px;
+}
+
+.quick-pincodes p {
+  font-size: 12px;
+  color: #878787;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.pincode-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pincode-chips span {
+  background: #f0f0f0;
+  border: 1px solid #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pincode-chips span:hover {
+  background: #2874f0;
+  color: white;
+  border-color: #2874f0;
+}
+
+.gps-row {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+}
+
+.gps-btn {
+  width: 100%;
+  background: #fb641b;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ADDRESS FORM */
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row-2 {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row-2 input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.full-width-field {
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.address-type-selector label {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 10px;
+}
+
+.type-chip {
+  padding: 8px 16px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  background: white;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.type-chip.active {
+  background: #e8f0fe;
+  border-color: #2874f0;
+  color: #2874f0;
+}
+
+.save-address-btn {
+  background: #2874f0;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+}

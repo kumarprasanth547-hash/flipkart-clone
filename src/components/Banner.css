@@ -1,0 +1,182 @@
+.hero-banner-section {
+  max-width: 1280px;
+  margin: 16px auto;
+  padding: 0 16px;
+}
+
+.banner-grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .banner-grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.banner-card {
+  border-radius: 16px;
+  padding: 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.banner-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* TV THEME - LIGHT BLUE */
+.banner-card.tv-theme {
+  background: linear-gradient(135deg, #b3e5fc 0%, #e1f5fe 100%);
+  color: #01579b;
+}
+
+.banner-card.tv-theme .banner-badge {
+  background-color: #0288d1;
+  color: #ffffff;
+}
+
+.banner-card.tv-theme .banner-title {
+  color: #0277bd;
+}
+
+/* PHONE THEME - DARK GREY */
+.banner-card.phone-theme {
+  background: linear-gradient(135deg, #263238 0%, #37474f 100%);
+  color: #ffffff;
+}
+
+.banner-card.phone-theme .banner-badge {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffe500;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.banner-card.phone-theme .banner-title {
+  color: #ffffff;
+}
+
+.banner-card.phone-theme .banner-subtext {
+  color: #b0bec5;
+}
+
+/* POCO THEME - ORANGE */
+.banner-card.poco-theme {
+  background: linear-gradient(135deg, #ff6f00 0%, #ff8f00 100%);
+  color: #ffffff;
+}
+
+.banner-card.poco-theme .banner-badge {
+  background-color: #ffe500;
+  color: #000000;
+}
+
+.banner-card.poco-theme .banner-title {
+  color: #ffffff;
+}
+
+/* CONTENT STYLING */
+.banner-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 2;
+  padding-right: 12px;
+}
+
+.banner-badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 12px;
+  width: fit-content;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.banner-title {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 6px 0;
+}
+
+.banner-price {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.banner-subtext {
+  font-size: 12px;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* IMAGE BOX */
+.banner-image-box {
+  width: 130px;
+  height: 140px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.banner-card:hover .banner-image-box img {
+  transform: scale(1.08);
+}
+
+.ad-tag {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.banner-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.banner-dots .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #cccccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.banner-dots .dot.active {
+  background-color: #2874f0;
+  width: 20px;
+  border-radius: 4px;
+}

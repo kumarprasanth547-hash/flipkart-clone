@@ -1,0 +1,152 @@
+.login-page {
+  background-color: #f1f3f6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container {
+  max-width: 850px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 0 16px;
+  flex: 1;
+}
+
+.login-card {
+  display: flex;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  min-height: 420px;
+}
+
+@media (max-width: 650px) {
+  .login-card {
+    flex-direction: column;
+  }
+}
+
+.login-sidebar {
+  background-color: #2874f0;
+  color: white;
+  padding: 40px 32px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.login-sidebar h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+}
+
+.login-sidebar p {
+  font-size: 15px;
+  color: #dbdbdb;
+  line-height: 1.5;
+}
+
+.sidebar-illustration {
+  font-size: 64px;
+  text-align: center;
+}
+
+.login-form-area {
+  flex: 1;
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-error-alert {
+  background-color: #ffebe9;
+  color: #d32f2f;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  border: 1px solid #ffcdd2;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.login-input:focus {
+  border-bottom-color: #2874f0;
+}
+
+.login-terms {
+  font-size: 12px;
+  color: #878787;
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.login-terms a {
+  color: #2874f0;
+  text-decoration: none;
+}
+
+.login-submit-btn {
+  background-color: #fb641b;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 2px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.login-submit-btn:hover {
+  background-color: #e65100;
+}
+
+.login-footer-hint {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 13px;
+  color: #878787;
+}
+
+.toggle-auth-container {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.toggle-auth-btn {
+  background: #ffffff;
+  color: #2874f0;
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 2px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.toggle-auth-btn:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+  background: #f8f9fa;
+}
